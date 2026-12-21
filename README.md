@@ -41,13 +41,13 @@ Run the script with administrator or root privileges to allow packet capture.
 **Windows (PowerShell):**
 
 ```powershell
-python sniffer.py
+python Basic-sniff.py
 ```
 
 **Linux:**
 
 ```bash
-sudo python3 sniffer.py
+sudo python3 Basic-sniff.py
 ```
 
 Once running, the sniffer captures packets and displays the available packet information in the terminal.
